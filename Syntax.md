@@ -2,7 +2,7 @@
 
 - Fields must exist in the object that was passed.
 - A point (`.`) in the field name signals index access, so a field named `friends.0.address.street` would also translate to a call to `data.friends[0].address.street`.
-- Fields must start with an alphabetical character and can contain only alphanumeric characters and `_`, unless surrounded by accent quotation marks, e.g. `` `$up30dy` ``.
+- Fields must start with an alphabetical character and can contain only alphanumeric characters, `.`, and `_`, unless surrounded by accent quotation marks, e.g. `` `$up30dy` ``.
 
 # Value Definition
 
