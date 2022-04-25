@@ -6,8 +6,10 @@
 
 # Value Definition
 
-- Values can either be numeric (e.g. `18` or `3.14`) or must be surrounded by single quotation marks (e.g. `'James Bond'`).
-- Array can be defined using parentheses and can only be combined with the operators `in` and `not in`. Array items are separated by using a space or a comma. E.g. `city in ('Berlin', 'Paris', 'Athens')` and `city in ('Berlin' 'Paris' 'Athens')` are equivalent.
+- Values can either be numeric (e.g. `18` or `3.14`) or must be surrounded by single or double quotation marks (e.g. `'James Bond'`).
+- Arrays can be defined using parentheses and can only be combined with the operators `in` and `not in`. Array items are separated by using a space or a comma. E.g. `city in ('Berlin', 'Paris', 'Athens')` and `city in ('Berlin' 'Paris' 'Athens')` are equivalent.
+
+The escaping symbol `\` can be used to escape quotation marks inside a field or value definition.
 
 # Operators
 
